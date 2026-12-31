@@ -45,6 +45,24 @@
 
 **首次燒錄會覆寫原廠分區表、程式及部分資料。** 請先核對板型與容量，將原機完整 Flash 備份妥善保存在私人位置。以下指令適用於已確認安全啟動與 Flash 加密均停用的裝置。
 
+### 用 Codex 或 Claude Code 安裝
+
+請用可傳輸資料的 USB 線把單字機接到電腦，保持開機。開啟這台電腦上的 **Codex 桌面版、Codex CLI 或 Claude Code**，複製下方整段貼上。需要讓助理能連上 GitHub、執行本機指令及存取 USB 序列埠。可直接使用已編譯的韌體。
+
+```text
+請直接在這台電腦上，將 VOCA1200 離線英文單字機安裝到我用 USB 連接的 FoloToy AI Passport。請用繁體中文回報，實際執行到燒錄、驗證與重啟完成。
+
+1. 從 https://github.com/donma/FolotoyPassportVoca1200.git 取得已驗證資源的版本 e4b0e8c80c9e2485462300880d8075c205c7231c。用新暫存目錄下載該 commit 的 ZIP 或以 Git checkout 該 commit。使用其中的 dist/delivery-manifest.json 與預先編譯好的檔案。
+2. 偵測作業系統、Python 與 USB 序列埠。優先使用已安裝的 esptool 4.8 至 4.x，必要時建立獨立 Python 虛擬環境，透過 pip 安裝 "esptool>=4.8,<5"。用 python -m serial.tools.list_ports -v 尋找裝置，依實際連接埠操作。有多個可能裝置時請我指定，找不到時提示我接線或喚醒後重新偵測。
+3. 先用 esptool 的 chip_id、read_mac、flash_id、get_security_info 讀取裝置資訊。確認為 ESP32-C3、8 MB Flash、安全啟動及 Flash 加密均停用。條件不符或無法確認就停止寫入。記住裝置識別碼，僅在本機核對。
+4. 確認清單中的六個檔案都在專案內，逐一核對長度及 SHA-256。按順序確認 bootloader.bin、partition-table.bin、VOCA1200.bin、words.bin、images.pack、audio.pack 的位址分別為 0x0、0x8000、0x10000、0x80000、0x180000、0x340000。任何一項有誤就停止。
+5. 用 read_flash 0x0 0x800000 將原機完整備份至使用者家目錄下的私人備份資料夾，檔名加上時間避免覆蓋。確認檔案為 8388608 位元組，計算 SHA-256，並用 verify_flash 比對原機。備份僅保存在本機，告訴我位置與核對結果。
+6. 說明將覆寫原廠分區表、程式與部分資料，列出目標連接埠與備份位置，等我確認後再寫入。寫入前重新核對裝置識別碼與檔案雜湊。使用 python -m esptool --chip esp32c3 --port 實際連接埠 write_flash --flash_mode dio --flash_freq 80m --flash_size 8MB 加上六組位址與檔案路徑，一次寫入。保留 NVS 與 PHY 分區，禁止全片清除或修改 eFuse。
+7. 用 verify_flash 逐一比對六個區段，在 115200 baud 開啟序列監看並重啟裝置，檢查開機紀錄是否載入 1239 筆詞彙。回報成功項目、備份位置和仍需人工確認的項目，提示我短按確定鍵試聽。若遇到錯誤，列出失敗步驟和已寫入範圍，保留備份，先處理原因再繼續。
+```
+
+### 手動燒錄
+
 下載並解壓縮 [完整專案](https://github.com/donma/FolotoyPassportVoca1200/archive/refs/heads/main.zip)，在 ESP-IDF 5.5.3 終端機進入包含本 README 的根目錄。以下以 COM5 為例，請依裝置實際連接埠調整。備份時請使用新的檔名。
 
 ```powershell
