@@ -1,0 +1,1013 @@
+VOCA1200 credits
+Images resized, padded and encoded as baseline JPEG.
+
+Chinese speech synthesized with installed Microsoft Yating voice.
+Windows voice software is not included. See the applicable Windows license.
+https://support.microsoft.com/en-gb/accessibility/windows/narrator/appendix-a-supported-languages-and-voices
+This is synthetic speech.
+English speech synthesized with Piper en_GB-alba-medium.
+Voice training source: University of Edinburgh, Alba corpus, CC BY 4.0.
+https://datashare.ed.ac.uk/handle/10283/3270
+https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alba/medium
+Generated speech is resampled, normalized, time-adjusted and Opus encoded.
+
+4 bat — File:Big-eared-townsend-fledermaus.jpg
+Creator: PD-USGov, exact author unknown
+Source: https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+5 hat — File:"Que vous soyez d'ici ou d'ailleurs, peu importe ici vous êtes ailleurs"... C'est un peu chez moi le @314cannes -wearetravel14 (15090424020).jpg
+Creator: Voyages etc...
+Source: https://commons.wikimedia.org/wiki/File:%22Que_vous_soyez_d%27ici_ou_d%27ailleurs,_peu_importe_ici_vous_%C3%AAtes_ailleurs%22..._C%27est_un_peu_chez_moi_le_@314cannes_-wearetravel14_(15090424020).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+8 map — File:World Map 1689.JPG
+Creator: Gerard van Schagen
+Source: https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+10 cat — File:20220523-FPAC-PJK-0283 TONED (cropped 2026).jpg
+Creator: USDAgov
+Source: https://commons.wikimedia.org/wiki/File:20220523-FPAC-PJK-0283_TONED_(cropped_2026).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+14 ant — File:Red Ant - March 2025.jpg
+Creator: Samantha Henneke from Seagrove, North Carolina, USA
+Source: https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+24 dog — File:"Louie the Italian Greyhound".jpg
+Creator: Jean Ogden Just Chaos Photography from Shelbyville,  KY
+Source: https://commons.wikimedia.org/wiki/File:%22Louie_the_Italian_Greyhound%22.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+26 book — May 2014 Books
+Creator: The Marmot
+Source: https://www.flickr.com/photos/38142119@N00/14169669030
+License: 2.0 https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, RGB conversion, proportional resize, black padding, JPEG
+
+44 pin — File:Standard pin.jpg
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:Standard_pin.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+52 bed — File:1Cavaleriemuseum Amersfoort - baracks.jpg
+Creator: FaceMePLS
+Source: https://commons.wikimedia.org/wiki/File:1Cavaleriemuseum_Amersfoort_-_baracks.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+59 pen — File:Carandache Ecridor.jpg
+Creator: Vadim Zhuravlev
+Source: https://commons.wikimedia.org/wiki/File:Carandache_Ecridor.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+68 bus — Weird School Bus
+Creator: KB35
+Source: https://www.flickr.com/photos/17021192@N00/1368677930
+License: 2.0 https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, RGB conversion, proportional resize, black padding, JPEG
+
+70 cup — Tea cup
+Creator: Bird Eye
+Source: https://www.flickr.com/photos/30812536@N00/231410069
+License: 2.0 https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, RGB conversion, proportional resize, black padding, JPEG
+
+74 bun — File:Sesame seed hamburger buns.jpg
+Creator: jeffreyw
+Source: https://commons.wikimedia.org/wiki/File:Sesame_seed_hamburger_buns.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+76 sun — File:05439jfIvatan Heritage Houses Capilla San Martin Bustos Bulacanfvf 17.JPG
+Creator: Judgefloro
+Source: https://commons.wikimedia.org/wiki/File:05439jfIvatan_Heritage_Houses_Capilla_San_Martin_Bustos_Bulacanfvf_17.JPG
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+81 box — File:02 Containers.jpg
+Creator: Anggun Tifani
+Source: https://commons.wikimedia.org/wiki/File:02_Containers.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+85 fox — File:Vulpes vulpes ssp fulvus.jpg
+Creator: Joanne Redwood
+Source: https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_ssp_fulvus.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+88 mom — File:Portrait of a woman holding a baby (I0024828).jpg
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:Portrait_of_a_woman_holding_a_baby_(I0024828).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+96 car — car
+Creator: carolinqua
+Source: https://www.flickr.com/photos/23706327@N03/2258477735
+License: 2.0 https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, RGB conversion, proportional resize, black padding, JPEG
+
+105 bee — File:Tetragonula carbonaria (14521993792).jpg
+Creator: Graham Wise from Brisbane, Australia
+Source: https://commons.wikimedia.org/wiki/File:Tetragonula_carbonaria_(14521993792).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+109 seed — File:Разнообразие семян.jpg
+Creator: Alexander Klepnev
+Source: https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+114 tree — Tree
+Creator: -epsilon-
+Source: https://www.flickr.com/photos/96297361@N02/8838398871
+License: 2.0 https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, RGB conversion, proportional resize, black padding, JPEG
+
+115 tea — File:A warm tray with tea cups a clay teapot golden tea and a small snack creates a peaceful traditional tea setting.jpg
+Creator: Testtestaaa
+Source: https://commons.wikimedia.org/wiki/File:A_warm_tray_with_tea_cups_a_clay_teapot_golden_tea_and_a_small_snack_creates_a_peaceful_traditional_tea_setting.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+116 sea — File:Beautiful morning at Sanur beach, Bali, Indonesia.jpg
+Creator: Hariyono Suwardi
+Source: https://commons.wikimedia.org/wiki/File:Beautiful_morning_at_Sanur_beach,_Bali,_Indonesia.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+127 pool — File:Backyardpool.jpg
+Creator: Vic Brincat from Keswick, Ontario, Canada
+Source: https://commons.wikimedia.org/wiki/File:Backyardpool.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+129 food — File:Good Food Display - NCI Visuals Online.jpg
+Creator: Unknown authorUnknown author
+Source: https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+131 root — File:Primary and secondary cotton roots.jpg
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:Primary_and_secondary_cotton_roots.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+134 news — File:Land on the Moon 7 21 1969-repair.jpg
+Creator: Jack Weir (1928-2005)
+Source: https://commons.wikimedia.org/wiki/File:Land_on_the_Moon_7_21_1969-repair.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+145 steak — File:Steak with shitaki mushrooms.jpg
+Creator: Jon Sullivan
+Source: https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+163 skirt — File:056620 ERM 3980 056620.jpg
+Creator: Eesti Rahva Muuseum
+Source: https://commons.wikimedia.org/wiki/File:056620_ERM_3980_056620.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+170 pie — File:Top down view of peach pie (722379748).jpg
+Creator: Heather from Maine, USA
+Source: https://commons.wikimedia.org/wiki/File:Top_down_view_of_peach_pie_(722379748).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+171 ice — File:Ice Block, Canal Park, Duluth (32752478892).jpg
+Creator: Sharon Mollerus
+Source: https://commons.wikimedia.org/wiki/File:Ice_Block,_Canal_Park,_Duluth_(32752478892).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+173 rice — File:20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg
+Creator: China News Service
+Source: https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+182 cow — File:"A cow's heaven is a flower's idea of hell.".jpg
+Creator: Ranjithkanth Tamilselvan J
+Source: https://commons.wikimedia.org/wiki/File:%22A_cow%27s_heaven_is_a_flower%27s_idea_of_hell.%22.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+192 toy — File:Toy car (AM 1996.165.95).jpg
+Creator: Fun Ho! Toy Company
+Source: https://commons.wikimedia.org/wiki/File:Toy_car_(AM_1996.165.95).jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+197 bag — File:'Crunch Bags' by Ilvy Jacobs (5123589504).jpg
+Creator: FaceMePLS from The Hague, The Netherlands
+Source: https://commons.wikimedia.org/wiki/File:%27Crunch_Bags%27_by_Ilvy_Jacobs_(5123589504).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+208 man — File:Outdoors-man-portrait (cropped).jpg
+Creator: Abhi Puthenpurackal
+Source: https://commons.wikimedia.org/wiki/File:Outdoors-man-portrait_(cropped).jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+209 ham — File:Ham (4).jpg
+Creator: Renee Comet (Photographer)
+Source: https://commons.wikimedia.org/wiki/File:Ham_(4).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+210 bank — File:London.bankofengland.arp.jpg
+Creator: Adrian Pingstone
+Source: https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+239 wall — File:Noel 2005 Pékin 031 muraille de chine Mutianyu.jpg
+Creator: No machine-readable author provided. Ofol assumed (based on copyright claims).
+Source: https://commons.wikimedia.org/wiki/File:Noel_2005_P%C3%A9kin_031_muraille_de_chine_Mutianyu.jpg
+License: CC BY 2.5 https://creativecommons.org/licenses/by/2.5
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+250 gift — File:Prezenty EXP 096 (ubt).JPG
+Creator: Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]
+Source: https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+257 ring — File:"Nebulítica" Signet Ring.jpg
+Creator: Camila Amaranto
+Source: https://commons.wikimedia.org/wiki/File:%22Nebul%C3%ADtica%22_Signet_Ring.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+259 milk — File:Glass of Milk (33657535532).jpg
+Creator: NIAID
+Source: https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+266 pear — File:A little girl holds a pear in her hand.jpg
+Creator: Shixart1985
+Source: https://commons.wikimedia.org/wiki/File:A_little_girl_holds_a_pear_in_her_hand.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+268 bread — File:-365 FreshBread Mar10 (25751715811).jpg
+Creator: terri_bateman
+Source: https://commons.wikimedia.org/wiki/File:-365_FreshBread_Mar10_(25751715811).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+281 sheep — File:Flock of sheep.jpg
+Creator: Keith Weller
+Source: https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+283 doll — File:Poupée c 1870.jpg
+Creator: Photo: Andreas Praefcke
+Source: https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_c_1870.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+288 frog — File:Red-eyed Leaf Frog (49661076226).jpg
+Creator: Charlie Jackson
+Source: https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_(49661076226).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+289 from — Position illustration for from
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+297 jeans — File:Jeans.jpg
+Creator: uploaded by Juanmak
+Source: https://commons.wikimedia.org/wiki/File:Jeans.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+298 beach — File:Race point (308191326).jpg
+Creator: Art01852
+Source: https://commons.wikimedia.org/wiki/File:Race_point_(308191326).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+299 peach — File:20160624-AMS-LSC-9000 (75-seconds) (28139699985).jpg
+Creator: U.S. Department of Agriculture
+Source: https://commons.wikimedia.org/wiki/File:20160624-AMS-LSC-9000_(75-seconds)_(28139699985).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+312 glue — File:AdhesivesForHouseUse004.jpg
+Creator: Babi Hijau
+Source: https://commons.wikimedia.org/wiki/File:AdhesivesForHouseUse004.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+319 cake — File:Pound layer cake.jpg
+Creator: Scheinwerfermann
+Source: https://commons.wikimedia.org/wiki/File:Pound_layer_cake.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+320 lake — File:-i---i- (31387900023).jpg
+Creator: Papa Pic from Eldorado, Argentina
+Source: https://commons.wikimedia.org/wiki/File:-i---i-_(31387900023).jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+335 rain — File:Hard rain on a roof.jpg
+Creator: W.carter
+Source: https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+350 nurse — File:Nurse checks blood pressure.jpg
+Creator: Linda Bartlett (Photographer)
+Source: https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+357 sky — File:July night sky (35972569256).jpg
+Creator: Uroš Novina from Semič, Slovenia
+Source: https://commons.wikimedia.org/wiki/File:July_night_sky_(35972569256).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+361 light — File:Prism flat rainbow (cropped).jpg
+Creator: User:Kelvinsong
+Source: https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+374 house — File:154810424 - Flickr - boyhands.jpg
+Creator: boyhands
+Source: https://commons.wikimedia.org/wiki/File:154810424_-_Flickr_-_boyhands.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+392 drum — File:(Miss)adventures- A weekend travel through time (5040942).jpg
+Creator: U.S. Air Force photo by Airman 1st Class Madeline Herzog
+Source: https://commons.wikimedia.org/wiki/File:(Miss)adventures-_A_weekend_travel_through_time_(5040942).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+402 lamp — File:500px photo (116464283).jpeg
+Creator: Younis Hantouli
+Source: https://commons.wikimedia.org/wiki/File:500px_photo_(116464283).jpeg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+423 into — Position illustration for into
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+424 inch — File:Inch tape (cropped).jpg
+Creator: MJCdetroit at English Wikipedia
+Source: https://commons.wikimedia.org/wiki/File:Inch_tape_(cropped).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+429 gym — File:2026-02-19 Открытие здание полиции Лосиноостровского района 14.jpg
+Creator: Максим Мишин / пресс-служба мэра и правительства Москвы
+Source: https://commons.wikimedia.org/wiki/File:2026-02-19_%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B8%D0%B8_%D0%9B%D0%BE%D1%81%D0%B8%D0%BD%D0%BE%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0_14.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+430 city — File:Batiment aunsein de la Ville de Majunga 02.jpg
+Creator: Lalinah
+Source: https://commons.wikimedia.org/wiki/File:Batiment_aunsein_de_la_Ville_de_Majunga_02.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+432 ear — File:180814-M-SQ016-854 (43272714645).jpg
+Creator: U.S. Department of Defense Current Photos
+
+Lance Cpl. Harrison Rakhshani/III Marine Expeditionary Force
+Source: https://commons.wikimedia.org/wiki/File:180814-M-SQ016-854_(43272714645).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+441 moon — File:12 april 2025.jpg
+Creator: Dhranican
+Source: https://commons.wikimedia.org/wiki/File:12_april_2025.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+445 soup — File:20260116 Soup with sausages in Moscow (92965).jpg
+Creator: Sergey A. / Sergey A.
+Source: https://commons.wikimedia.org/wiki/File:20260116_Soup_with_sausages_in_Moscow_(92965).jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+464 baby — File:The newborn baby in men.jpg
+Creator: Kimberly Vardeman
+Source: https://commons.wikimedia.org/wiki/File:The_newborn_baby_in_men.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+474 waiter — File:Annie O'Black 1973.jpg
+Creator: Lars Jacob
+Source: https://commons.wikimedia.org/wiki/File:Annie_O%27Black_1973.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+485 desk — File:Bureau table MET DP108643.jpg
+Creator: John Townsend
+Source: https://commons.wikimedia.org/wiki/File:Bureau_table_MET_DP108643.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+504 chair — File:Set of fourteen side chairs MET DP110780.jpg
+Creator: Thomas Chippendale
+Source: https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+510 over — Position illustration for over
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+525 salt — File:Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran to Lower Cambrian; Khewra Salt Mine, Salt Range, Pakistan) 14.jpg
+Creator: James St. John
+Source: https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+531 T-shirt — File:Woman in a V-Neck T-Shirt.jpg
+Creator: Spreadshirt
+Source: https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+541 bike — File:Bicycle with a very very low frame.jpg
+Creator: Andrej Shadura
+Source: https://commons.wikimedia.org/wiki/File:Bicycle_with_a_very_very_low_frame.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+544 kite — File:Kitesflying.jpg
+Creator: Jon Sullivan
+Source: https://commons.wikimedia.org/wiki/File:Kitesflying.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+567 eye — File:A Hazel.jpg
+Creator: Computer0001
+Source: https://commons.wikimedia.org/wiki/File:A_Hazel.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+576 money — File:Euro coins and banknotes (cropped).jpg
+Creator: Avij (talk · contribs)
+Source: https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+584 under — Position illustration for under
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+618 above — Position illustration for above
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+623 woman — File:Woman at Lover's Bridge Tanjung Sepat (cropped).jpg
+Creator: John Ragai
+Source: https://commons.wikimedia.org/wiki/File:Woman_at_Lover%27s_Bridge_Tanjung_Sepat_(cropped).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+637 phone — File:01 02 2023 - Sessão Plenária (52662285857).jpg
+Creator: Câmara Municipal de Curitiba
+Source: https://commons.wikimedia.org/wiki/File:01_02_2023_-_Sess%C3%A3o_Plen%C3%A1ria_(52662285857).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+642 below — Position illustration for below
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+649 river — File:A flowing river in Kazakhstan, Karashyk.jpg
+Creator: Mikotyansakira
+Source: https://commons.wikimedia.org/wiki/File:A_flowing_river_in_Kazakhstan,_Karashyk.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+656 floor — File:Parquet flooring in Musée des arts décoratifs de Strasbourg.jpg
+Creator: Amada44
+Source: https://commons.wikimedia.org/wiki/File:Parquet_flooring_in_Mus%C3%A9e_des_arts_d%C3%A9coratifs_de_Strasbourg.jpg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+664 glass — File:Drinkware.jpg
+Creator: rawpixel.com
+Source: https://commons.wikimedia.org/wiki/File:Drinkware.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+665 dress — File:A Great Day in New York, New York (3605691598).jpg
+Creator: Jazz Guy from New Jersey, United States
+Source: https://commons.wikimedia.org/wiki/File:A_Great_Day_in_New_York,_New_York_(3605691598).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+674 lunch — File:Russian Lunch.jpg
+Creator: S. Kleinmichel
+Source: https://commons.wikimedia.org/wiki/File:Russian_Lunch.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+691 plate — File:Aluminium bord - Nationaal Monument Kamp Vught Vught-001.jpg
+Creator: Chris Booms
+Source: https://commons.wikimedia.org/wiki/File:Aluminium_bord_-_Nationaal_Monument_Kamp_Vught_Vught-001.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+695 sugar — File:Sucre blanc cassonade complet rapadura.jpg
+Creator: Romain Behar
+Source: https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+699 truck — File:2018 Romanital Gringo 1.2 (Changan).jpg
+Creator: Rutger van der Maar
+Source: https://commons.wikimedia.org/wiki/File:2018_Romanital_Gringo_1.2_(Changan).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+709 fruit — File:Fruit Platter- Seasonal Fruits.jpg
+Creator: روتانا
+Source: https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+712 apple — File:16.8.20 1 Borovany Poklady z diecéze 154 (50236237482).jpg
+Creator: Donald Judge
+Source: https://commons.wikimedia.org/wiki/File:16.8.20_1_Borovany_Poklady_z_diec%C3%A9ze_154_(50236237482).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+713 clock — File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg
+Creator: Christoph Braun
+Source: https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+725 pizza — File:Pizza-3007395.jpg
+Creator: igorovsyannykov
+Source: https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+727 juice — File:Orange juice 1.jpg
+Creator: Agricultural Research Service
+Source: https://commons.wikimedia.org/wiki/File:Orange_juice_1.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+729 grape — File:04.02.2022 - Prefeita Paula Mascarenhas participa da Abertura da Colheita e Feira Municipal da Uva - Foto- Gustavo Vara.jpg
+Creator: Prefeitura de Pelotas
+Source: https://commons.wikimedia.org/wiki/File:04.02.2022_-_Prefeita_Paula_Mascarenhas_participa_da_Abertura_da_Colheita_e_Feira_Municipal_da_Uva_-_Foto-_Gustavo_Vara.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+734 candy — File:Candy in Damascus.jpg
+Creator: Elisa  Azzali
+Source: https://commons.wikimedia.org/wiki/File:Candy_in_Damascus.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+735 honey — File:Runny hunny.jpg
+Creator: Scott Bauer, USDA ARS
+Source: https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+745 socks — File:HandKnittedWhiteLaceSock.jpg
+Creator: Loggie-log
+Source: https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+757 towel — File:Zusammengelegte Handtücher.jpg
+Creator: User:Mattes
+Source: https://commons.wikimedia.org/wiki/File:Zusammengelegte_Handt%C3%BCcher.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+761 fever — File:Symptoms-fever.jpg
+Creator: CDC
+Source: https://commons.wikimedia.org/wiki/File:Symptoms-fever.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+764 along — Position illustration for along
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+769 school — File:Школа №2 г. Краснотурьинска.jpg
+Creator: S. Kleinmichel
+Source: https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+770 coffee — File:Latte and dark coffee.jpg
+Creator: Bex Walton
+Source: https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+771 rabbit — File:20220520-FPAC-PJK-0897 TONED.jpg
+Creator: USDAgov
+Source: https://commons.wikimedia.org/wiki/File:20220520-FPAC-PJK-0897_TONED.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+774 around — Position illustration for around
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+780 family — File:Sauk Indian family by Frank Rinehart 1899.jpg
+Creator: Frank Rinehart
+Source: https://commons.wikimedia.org/wiki/File:Sauk_Indian_family_by_Frank_Rinehart_1899.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+792 street — File:Typical Street In The Royal Borough Of Kensington And Chelsea In London.jpg
+Creator: Onofre_Bouvila.
+Source: https://commons.wikimedia.org/wiki/File:Typical_Street_In_The_Royal_Borough_Of_Kensington_And_Chelsea_In_London.jpg
+License: CC BY 2.5 https://creativecommons.org/licenses/by/2.5
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+797 across — Position illustration for across
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+798 flower — File:2aOboRA53sAOO7ZkH6xyyCqFzo4RkeBTYIKNZDEG.jpg
+Creator: Roy Cassy
+Source: https://commons.wikimedia.org/wiki/File:2aOboRA53sAOO7ZkH6xyyCqFzo4RkeBTYIKNZDEG.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+803 mother — File:Portrait of a woman holding a baby (I0024828).jpg
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:Portrait_of_a_woman_holding_a_baby_(I0024828).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+807 behind — Position illustration for behind
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+813 inside — Position illustration for inside
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+816 island — File:Oahu.jpg
+Creator: Earth Sciences and Image Analysis, NASA-Johnson Space Center
+Source: https://commons.wikimedia.org/wiki/File:Oahu.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+830 sports — File:Youth-soccer-indiana.jpg
+Creator: Tysto
+Source: https://commons.wikimedia.org/wiki/File:Youth-soccer-indiana.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+844 writer — File:Francisco de Goya y Lucientes - Gaspar Melchor de Jovellanos.jpg
+Creator: Unknown authorUnknown author
+Source: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+852 window — File:.... - panoramio - hassan jafari (1).jpg
+Creator: hassan jafari
+Source: https://commons.wikimedia.org/wiki/File:...._-_panoramio_-_hassan_jafari_(1).jpg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+854 pencil — File:, WHITE moment , - Flickr - arquera.jpg
+Creator: Emi Yañez from Barcelona, Spain
+Source: https://commons.wikimedia.org/wiki/File:,_WHITE_moment_,_-_Flickr_-_arquera.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+855 marker — File:2015071001 Faserschreiber.jpg
+Creator: VSchagow
+Source: https://commons.wikimedia.org/wiki/File:2015071001_Faserschreiber.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+856 eraser — File:Ain Eraser.jpg
+Creator: Tomidaooooooo
+Source: https://commons.wikimedia.org/wiki/File:Ain_Eraser.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+863 parent — File:Parents and their baby.jpg
+Creator: sheldonl
+Source: https://commons.wikimedia.org/wiki/File:Parents_and_their_baby.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+869 cheese — File:International cheese platters.jpg
+Creator: Tim Reckmann
+Source: https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+877 tennis — File:1339 Morale and Recreation, Various Photos - DPLA - 0f2d132f74ad72189db6a7f516ede48f (page 92).jpg
+Creator: Department of Defense. Department of the Army. Office of the Surgeon General. U.S. Army Medical Command. Fitzsimons Army Medical Center. (10/2/1994 - 1999)
+Source: https://commons.wikimedia.org/wiki/File:1339_Morale_and_Recreation,_Various_Photos_-_DPLA_-_0f2d132f74ad72189db6a7f516ede48f_(page_92).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+878 singer — File:Ah cricket 20122 (7364759010).jpg
+Creator: Owen Lucas from Bath, UK
+Source: https://commons.wikimedia.org/wiki/File:Ah_cricket_20122_(7364759010).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+884 soccer — File:12 maj 2024.jpg
+Creator: TedQ06
+Source: https://commons.wikimedia.org/wiki/File:12_maj_2024.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+887 string — File:Length of string.jpg
+Creator: Windell Oskay
+Source: https://commons.wikimedia.org/wiki/File:Length_of_string.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+889 button — File:Reserveknapper til Hans' uniform.jpg
+Creator: Europeana staff photographer
+Source: https://commons.wikimedia.org/wiki/File:Reserveknapper_til_Hans%27_uniform.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+890 beside — Position illustration for beside
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+892 jacket — File:95-76-K Uniform, Working Khaki, Aviation Midshipman,Jacket (5476583616).jpg
+Creator: Naval History & Heritage Command from Washington, DC, USA
+Source: https://commons.wikimedia.org/wiki/File:95-76-K_Uniform,_Working_Khaki,_Aviation_Midshipman,Jacket_(5476583616).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+899 tomato — File:- panoramio - ✿ Vlinder ✿ (28).jpg
+Creator: ✿ Vlinder  ✿
+Source: https://commons.wikimedia.org/wiki/File:-_panoramio_-_%E2%9C%BF_Vlinder_%E2%9C%BF_(28).jpg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+902 picnic — File:Thomas Cole's "The Picnic", Brooklyn Museum IMG 3787.JPG
+Creator: Thomas Cole
+Source: https://commons.wikimedia.org/wiki/File:Thomas_Cole%27s_%22The_Picnic%22,_Brooklyn_Museum_IMG_3787.JPG
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+908 banana — File:2016-09-15 04-25-35 recup.jpg
+Creator: Thomas Bresson
+Source: https://commons.wikimedia.org/wiki/File:2016-09-15_04-25-35_recup.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+909 basket — File:Baskets in Haikou 03.jpg
+Creator: Anna Frodesiak
+Source: https://commons.wikimedia.org/wiki/File:Baskets_in_Haikou_03.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+910 turtle — File:Visit by Virginijus Sinkevičius, European Commissioner, to Reunion (P-062290-00-13).jpg
+Creator: Europäische Kommission - Audiovisueller Dienst, CE - Service audiovisuel, Ophélie Vinot, EC - Audiovisual Service, FACTSTORY
+Source: https://commons.wikimedia.org/wiki/File:Visit_by_Virginijus_Sinkevi%C4%8Dius,_European_Commissioner,_to_Reunion_(P-062290-00-13).jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+912 fridge — File:2018 05 28b Bowmont Inn Penticton 10 (42862420851).jpg
+Creator: Blake Handley from Victoria, Canada
+Source: https://commons.wikimedia.org/wiki/File:2018_05_28b_Bowmont_Inn_Penticton_10_(42862420851).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+915 wallet — File:6. Wallet - Flickr - Saad.Akhtar.jpg
+Creator: Saad Akhtar from New Delhi, India
+Source: https://commons.wikimedia.org/wiki/File:6._Wallet_-_Flickr_-_Saad.Akhtar.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+916 violin — File:"Barcelli".jpg
+Creator: DocBarc
+Source: https://commons.wikimedia.org/wiki/File:%22Barcelli%22.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+921 noodle — File:20240119 124702 Noodles.jpg
+Creator: Rakoon
+Source: https://commons.wikimedia.org/wiki/File:20240119_124702_Noodles.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+922 seesaw — File:Francisco de Goya - El Balancín (Philadelphia Museum of Art).jpg
+Creator: Francisco Goya
+Source: https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_El_Balanc%C3%ADn_(Philadelphia_Museum_of_Art).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+931 bakery — File:Belgium 2013 (11620905224).jpg
+Creator: Bryan Ledgard
+Source: https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+934 papaya — File:Carica papaya - Köhler–s Medizinal-Pflanzen-029.jpg
+Creator: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen
+Source: https://commons.wikimedia.org/wiki/File:Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+953 between — Position illustration for between
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+958 teacher — File:A public high school teacher in a classroom in the United States 08.jpg
+Creator: Harrison Keely
+Source: https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+968 clothes — File:Clothes.jpg
+Creator: Unknown authorUnknown author
+Source: https://commons.wikimedia.org/wiki/File:Clothes.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+972 classroom — File:Elementary classroom in Alaska.jpg
+Creator: Liz
+Source: https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+973 bicycle — File:Bicycle with a very very low frame.jpg
+Creator: Andrej Shadura
+Source: https://commons.wikimedia.org/wiki/File:Bicycle_with_a_very_very_low_frame.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+975 notebook — File:Notebooks.jpg
+Creator: L.Marie
+Source: https://commons.wikimedia.org/wiki/File:Notebooks.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1020 baseball — File:10th Annual Far East All-Stars and Scouting Combine Held Onboard CFAY (9076334).jpg
+Creator: U.S. Navy photo by James Kimber
+Source: https://commons.wikimedia.org/wiki/File:10th_Annual_Far_East_All-Stars_and_Scouting_Combine_Held_Onboard_CFAY_(9076334).jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1021 weather — File:Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg
+Creator: Maxime Raynal from France
+Source: https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1023 library — File:SanDiegoCityCollegeLearningResource - bookshelf.jpg
+Creator: Joe Crawford from Moorpark, California, USA
+Source: https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1037 mountain — File:20160919164811 - Black Mountain south of Cooktown (29264110154).jpg
+Creator: Felix Dance
+Source: https://commons.wikimedia.org/wiki/File:20160919164811_-_Black_Mountain_south_of_Cooktown_(29264110154).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1062 envelope — File:Envelope - Boonville Address-000.jpg
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:Envelope_-_Boonville_Address-000.jpg
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1079 popcorn — File:0842Malolos Historic Town Center Bulacan Landmarks 01.jpg
+Creator: Judgefloro
+Source: https://commons.wikimedia.org/wiki/File:0842Malolos_Historic_Town_Center_Bulacan_Landmarks_01.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1082 sweater — File:"WIN" patterned sweater.JPG
+Creator: Not specified
+Source: https://commons.wikimedia.org/wiki/File:%22WIN%22_patterned_sweater.JPG
+License: Public domain 
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1090 pumpkin — File:06.17 總統視導「行政院農委會高雄區農改場澎湖分場」 (48078148652).jpg
+Creator: 總統府
+Source: https://commons.wikimedia.org/wiki/File:06.17_%E7%B8%BD%E7%B5%B1%E8%A6%96%E5%B0%8E%E3%80%8C%E8%A1%8C%E6%94%BF%E9%99%A2%E8%BE%B2%E5%A7%94%E6%9C%83%E9%AB%98%E9%9B%84%E5%8D%80%E8%BE%B2%E6%94%B9%E5%A0%B4%E6%BE%8E%E6%B9%96%E5%88%86%E5%A0%B4%E3%80%8D_(48078148652).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1120 through — Position illustration for through
+Creator: VOCA1200 project
+Source: tools/draw_positions.py
+License: Original project illustration 
+Modifications: Drawn and encoded as JPEG
+
+1163 vegetable — File:A group of eggplants.jpg
+Creator: Mbigul
+Source: https://commons.wikimedia.org/wiki/File:A_group_of_eggplants.jpg
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1165 supermarket — File:SZ 深圳 Shenzhen BaoAn 上屋大道 ShangWu Blvd 田心 TianXin shop Good Option 茂華優選 Mao Hua You Xuan Supermarket goods 辣醬 bottles September 2026 N13P 03.jpg
+Creator: HUTSEUM ChamZ
+Source: https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_BaoAn_%E4%B8%8A%E5%B1%8B%E5%A4%A7%E9%81%93_ShangWu_Blvd_%E7%94%B0%E5%BF%83_TianXin_shop_Good_Option_%E8%8C%82%E8%8F%AF%E5%84%AA%E9%81%B8_Mao_Hua_You_Xuan_Supermarket_goods_%E8%BE%A3%E9%86%AC_bottles_September_2026_N13P_03.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1170 strawberry — File:2015-365-149 Where Do Those Monsters Grow? (18255992275).jpg
+Creator: cogdogblog
+Source: https://commons.wikimedia.org/wiki/File:2015-365-149_Where_Do_Those_Monsters_Grow%3F_(18255992275).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1171 butterfly — File:Baltimore checkerspot on Water Forget-Me-Not.jpg
+Creator: Jarrod Fyie
+Source: https://commons.wikimedia.org/wiki/File:Baltimore_checkerspot_on_Water_Forget-Me-Not.jpg
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1183 television — File:1984-bultext-2.jpg
+Creator: Министерство на съобщенията на Народна Република България
+Source: https://commons.wikimedia.org/wiki/File:1984-bultext-2.jpg
+License: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+1191 refrigerator — File:2018 05 28b Bowmont Inn Penticton 10 (42862420851).jpg
+Creator: Blake Handley from Victoria, Canada
+Source: https://commons.wikimedia.org/wiki/File:2018_05_28b_Bowmont_Inn_Penticton_10_(42862420851).jpg
+License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+Modifications: EXIF orientation, proportional resize, black padding, JPEG
+
+Noto Emoji illustrations, Google, Apache License 2.0.
+https://github.com/googlefonts/noto-emoji
+Modified to 64x64, quantized and encoded for the display.
+
+Jacket: studio background masked. Selected studio photos: edge-connected white backgrounds removed.
+
+904 temple — Dianji Temple, Keelung 20140107.jpg
+Creator: MiNe (sfmine79)
+Source: https://commons.wikimedia.org/wiki/File:Dianji_Temple,_Keelung_20140107.jpg
+License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+Modifications: EXIF orientation, proportional resize, black padding, JPEG.
+Original scene compositions incorporate Noto Emoji, Google, Apache License 2.0.
+Sprites are resized, combined with original drawings and arrows, and quantized.

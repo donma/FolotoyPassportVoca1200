@@ -1,0 +1,24 @@
+{
+  "illustrated_words": 1235,
+  "photo_assets": 123,
+  "scene_assets": 448,
+  "pack_bytes": 1557135,
+  "blank_words": [
+    {
+      "id": 95,
+      "word": "are"
+    },
+    {
+      "id": 494,
+      "word": "when"
+    },
+    {
+      "id": 950,
+      "word": "though"
+    },
+    {
+      "id": 1122,
+      "word": "although"
+    }
+  ]
+}

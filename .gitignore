@@ -1,0 +1,15 @@
+/firmware/build/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/firmware/managed_components/
+/tools/
+/ai-guide/
+/ai-guide*/
+.venv/
+cache/
+backups/
+*.log
+*.elf
+*.map
+*.flash-backup.bin
+*original-8mb.bin

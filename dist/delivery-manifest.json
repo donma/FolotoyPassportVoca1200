@@ -1,0 +1,54 @@
+{
+  "target": "esp32c3",
+  "flash_bytes": 8388608,
+  "english_voice": "alba",
+  "chinese_voice": "windows-yating",
+  "audio_codec": "opus",
+  "bitrate_kbps": 16,
+  "words": 1239,
+  "writes": [
+    {
+      "file": "dist/firmware/bootloader.bin",
+      "offset": 0,
+      "bytes": 21024,
+      "erase_end_exclusive": 24576,
+      "sha256": "25b1aabf4b3393dadd324d927250272a4cacfd33f42a79b28fe0af004ce4a2cb"
+    },
+    {
+      "file": "dist/firmware/partition-table.bin",
+      "offset": 32768,
+      "bytes": 3072,
+      "erase_end_exclusive": 36864,
+      "sha256": "367b16a38c9d693c12fed320be1456a7337cd6de7281a30e040886f9aa7b18f3"
+    },
+    {
+      "file": "dist/firmware/VOCA1200.bin",
+      "offset": 65536,
+      "bytes": 398240,
+      "erase_end_exclusive": 466944,
+      "sha256": "86caf5503416076176c4d7008558e05d9b69926031cf94dca41e226521958c8d"
+    },
+    {
+      "file": "dist/release/words.bin",
+      "offset": 524288,
+      "bytes": 928972,
+      "erase_end_exclusive": 1454080,
+      "sha256": "3628d49f3ee6766b94068a591bfc3bbeecd10e4d5b5f5c5e03e5704bda5517e7"
+    },
+    {
+      "file": "dist/release/images.pack",
+      "offset": 1572864,
+      "bytes": 1557135,
+      "erase_end_exclusive": 3133440,
+      "sha256": "f1a73a90d3fecc774d410f658c6571597e108c2799d4344c77aa636bd69726b1"
+    },
+    {
+      "file": "dist/release/audio.pack",
+      "offset": 3407872,
+      "bytes": 4928584,
+      "erase_end_exclusive": 8339456,
+      "sha256": "53c6569424e764fab8a052ffb75da5875a137d49be3f559c88503473e960e12c"
+    }
+  ],
+  "physical_validation": "pending"
+}

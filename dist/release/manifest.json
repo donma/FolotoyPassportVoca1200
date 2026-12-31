@@ -1,0 +1,62 @@
+{
+  "andika-OFL.txt": {
+    "bytes": 4506,
+    "sha256": "43ee152fcd7be0c6eb3468f3012e776cb75bf88f5dec548be0aa4619bf438f9e"
+  },
+  "Apache-2.0.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "audio.pack": {
+    "bytes": 4928584,
+    "sha256": "53c6569424e764fab8a052ffb75da5875a137d49be3f559c88503473e960e12c"
+  },
+  "CREDITS.txt": {
+    "bytes": 51896,
+    "sha256": "14103cc4f8c0c8189b5d18012bd748b1512779e8335d7be09a02632eec8e6e5d"
+  },
+  "emoji-credits.json": {
+    "bytes": 71617,
+    "sha256": "cc75c897957df1e308c2fe18e9dad9c1d030e353b2224f4e96d9c4fc871d2bf3"
+  },
+  "image-map.json": {
+    "bytes": 23102,
+    "sha256": "e29eb3aae2722299684de50a093d9082701fb190c8910881925a008c86646d6f"
+  },
+  "image-size-report.json": {
+    "bytes": 359,
+    "sha256": "23ae7364494dc53199adddc756cbd6e0ec508105be6ec73f23c9ab722723493f"
+  },
+  "images.pack": {
+    "bytes": 1557135,
+    "sha256": "f1a73a90d3fecc774d410f658c6571597e108c2799d4344c77aa636bd69726b1"
+  },
+  "layout-report.json": {
+    "bytes": 283,
+    "sha256": "500640fbd807a8da771c289471774b9896707770c6c9e996aa51b799212ec341"
+  },
+  "LICENSE-FoloToy.txt": {
+    "bytes": 1085,
+    "sha256": "cb7ecfa19d8706fb4b499bf519b4395ed134aea2b433786578b3cddbc05a2f6b"
+  },
+  "noto-emoji-font-OFL.txt": {
+    "bytes": 4330,
+    "sha256": "500bb1ccf43df7bbb522112f9133a52b16e1c35e809632f5d8609b179152de5b"
+  },
+  "notosanstc-OFL.txt": {
+    "bytes": 4388,
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  },
+  "opus-COPYING.txt": {
+    "bytes": 1945,
+    "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551"
+  },
+  "scene-credits.json": {
+    "bytes": 65427,
+    "sha256": "65870080e22218b57f2f07297a895b29139d6ae502fb8b964741b358a78fde91"
+  },
+  "words.bin": {
+    "bytes": 928972,
+    "sha256": "3628d49f3ee6766b94068a591bfc3bbeecd10e4d5b5f5c5e03e5704bda5517e7"
+  }
+}

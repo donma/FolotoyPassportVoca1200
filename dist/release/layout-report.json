@@ -1,0 +1,15 @@
+{
+  "count": 1239,
+  "bytes": 928972,
+  "missing": {
+    "en": [],
+    "zh": []
+  },
+  "min_english_px": 27,
+  "min_chinese_px": 30,
+  "english_below_32": [
+    1232
+  ],
+  "chinese_below_24": [],
+  "method": "Host-measured glyph bounds; zlib-compressed 1-bit raster"
+}

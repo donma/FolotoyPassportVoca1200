@@ -1,0 +1,2242 @@
+[
+  {
+    "id": 3000006,
+    "recipe": "person,11,5,42|e,16,25,47,51,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000013,
+    "recipe": "fan",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000015,
+    "recipe": "apple,2,18,25|t,+,32,31,19,blue|ball,38,18,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000016,
+    "recipe": "person,1,11,34|ball,37,21,23|l,28,36,42,34,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000025,
+    "recipe": "gift,3,17,29|a,31,32,43,32|girl,42,10,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000031,
+    "recipe": "person,3,11,31|wallet,34,21,26|t,×,47,47,17,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000033,
+    "recipe": "man,3,9,35|key,37,22,24|l,27,33,42,33,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000036,
+    "recipe": "bulb,4,9,35|coin,35,30,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000038,
+    "recipe": "ball,33,14,27|hand,4,16,31|a,24,30,42,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000040,
+    "recipe": "seated",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000047,
+    "recipe": "gift,3,13,30|a,29,30,43,30|person,42,10,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000048,
+    "recipe": "door,4,7,35|walking,34,19,27|a,22,45,44,45,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000052,
+    "recipe": "bed,4,8,56",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000057,
+    "recipe": "clock,3,8,32|box,35,24,25|t,⋯,42,14,17,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000066,
+    "recipe": "metro,5,9,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000067,
+    "recipe": "sun,3,8,28|rain,34,8,28|t,↔,32,47,23,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000072,
+    "recipe": "flower,5,7,38|wilt,33,20,28|a,24,43,43,43",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000083,
+    "recipe": "t,×,32,32,40,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000084,
+    "recipe": "cloud,5,23,54|star,20,3,24|e,23,4,41,12,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000088,
+    "recipe": "woman,4,7,36|baby,32,29,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000093,
+    "recipe": "person,25,8,36|a,4,35,30,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000094,
+    "recipe": "person,27,9,32|bag,3,24,24|a,10,14,32,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000100,
+    "recipe": "moon,5,8,43|star,40,4,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000103,
+    "recipe": "house,3,4,37|l,6,51,58,51,green|plant,35,30,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000105,
+    "recipe": "bee,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000106,
+    "recipe": "person,3,11,32|water,39,12,23|t,!,43,49,19,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000111,
+    "recipe": "hand,3,20,30|heart,35,13,27|a,26,34,42,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000112,
+    "recipe": "man,2,15,26|woman,36,15,26|a,23,35,40,35,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000113,
+    "recipe": "gift,5,13,36|t,$,49,35,24,blue|l,39,48,58,22,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000120,
+    "recipe": "person,35,10,28|people,2,23,34|a,30,16,48,11",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000121,
+    "recipe": "apple,2,18,19|apple,23,18,19|apple,44,18,19|t,✓,12,45,15|t,✓,33,45,15|t,✓,54,45,15",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000122,
+    "recipe": "teacher,2,7,42|book,39,29,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000123,
+    "recipe": "lion,3,14,28|bird,34,16,23|r,3,13,61,54,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000124,
+    "recipe": "boy,3,10,27|girl,34,10,27|t,+,32,47,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000128,
+    "recipe": "smile,8,8,47|t,?,49,16,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000130,
+    "recipe": "room",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000134,
+    "recipe": "newspaper,5,7,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000135,
+    "recipe": "person,3,13,34|speech,31,7,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000137,
+    "recipe": "cloud,5,8,27|sun,33,8,27|t,?,32,43,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000139,
+    "recipe": "person,7,12,33|a,34,43,59,43",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000141,
+    "recipe": "house,17,8,40|person,3,29,24|e,2,27,28,57,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000143,
+    "recipe": "r,5,19,28,46,blue|r,38,19,59,46,blue|l,31,15,35,27,red|l,35,27,29,35,red|l,29,35,35,50,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000144,
+    "recipe": "trophy,8,7,46|star,43,5,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000151,
+    "recipe": "ball,2,19,19|t,+,29,31,20,blue|ball,39,10,22|ball,40,33,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000154,
+    "recipe": "people,2,21,34|t,!,48,18,20,red|t,!,53,40,16,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000168,
+    "recipe": "plant,3,13,26|a,29,32,40,32|wilt,40,13,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000177,
+    "recipe": "a,32,51,32,9|l,9,51,55,51,blue|house,4,27,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000178,
+    "recipe": "brain,9,10,46|think,39,4,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000184,
+    "recipe": "clock,7,5,45|e,34,39,59,59,gold|t,•,46,49,16,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000186,
+    "recipe": "unlock,4,11,33|check,35,23,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000187,
+    "recipe": "people,4,15,34|gift,37,19,26|l,22,42,51,42,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000195,
+    "recipe": "pot,9,17,46|t,~,22,14,15,blue|t,~,39,8,15,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000196,
+    "recipe": "c,19,32,13,blue|c,45,32,13,gold|a,6,12,25,20,blue|a,58,12,39,20,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000203,
+    "recipe": "backbody",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000204,
+    "recipe": "lastseq",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000205,
+    "recipe": "pasttime",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000206,
+    "recipe": "fast",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000207,
+    "recipe": "man,2,13,23|ball,24,9,17|woman,40,13,23|a,18,42,47,42",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000211,
+    "recipe": "people,3,17,38|music,37,5,24|drum,33,34,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000214,
+    "recipe": "bath,5,5,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000216,
+    "recipe": "apple,2,21,18|apple,23,21,18|apple,44,21,18|e,42,17,63,43,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000217,
+    "recipe": "people,17,12,43|a,3,17,23,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000218,
+    "recipe": "hand,1,21,23|ball,25,18,24|ball,51,20,11|e,24,15,50,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000220,
+    "recipe": "hand,1,25,20|ball,23,26,14|ball,43,12,21|e,40,9,64,36,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000222,
+    "recipe": "hand,0,27,19|apple,17,13,22|apple,28,32,23|e,15,10,53,58,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000223,
+    "recipe": "hand,0,25,17|apple,38,7,14|apple,49,22,14|e,35,4,64,40,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000224,
+    "recipe": "road,4,35,50|a,9,16,47,27|flag,44,4,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000225,
+    "recipe": "thinking,8,8,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000226,
+    "recipe": "people,2,11,36|bag,39,20,22|l,24,44,51,44,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000227,
+    "recipe": "box,11,12,42|question,38,4,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000229,
+    "recipe": "man,10,15,43|briefcase,38,36,23|star,3,5,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000235,
+    "recipe": "apple,1,20,19|apple,22,20,19|apple,43,20,19|t,✓,32,47,22,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000242,
+    "recipe": "apple,3,16,24|t,+,32,30,18,blue|ball,39,16,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000243,
+    "recipe": "dog,1,12,37|ball,40,22,21|l,27,43,53,43,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000246,
+    "recipe": "cup,13,25,35|water,27,3,20|a,32,17,32,30,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000247,
+    "recipe": "plant,2,18,25|a,27,32,39,32|wilt,38,15,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000249,
+    "recipe": "person,2,19,29|think,24,4,24|target,42,23,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000257,
+    "recipe": "ring,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000258,
+    "recipe": "woman,8,9,43|r,39,34,58,49,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000263,
+    "recipe": "wilt,7,9,48|t,×,49,45,17,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000264,
+    "recipe": "light,8,16,28|a,34,32,41,32|wilt,39,13,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000270,
+    "recipe": "bag,4,13,35|check,37,21,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000276,
+    "recipe": "hand,2,18,26|a,26,31,40,31,blue|box,39,17,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000279,
+    "recipe": "building,4,9,39|bag,34,27,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000283,
+    "recipe": "doll,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000286,
+    "recipe": "stop,10,8,44",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000291,
+    "recipe": "battery,5,10,43|t,!,48,34,20,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000292,
+    "recipe": "apple,4,15,29|camera,37,24,24|t,✓,43,12,17,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000293,
+    "recipe": "handshake,3,18,38|note,38,10,24|check,40,36,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000300,
+    "recipe": "ball,2,16,16|ball,22,12,25|ball,44,8,19|e,0,13,20,38,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000302,
+    "recipe": "person,4,17,31|speech,31,5,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000308,
+    "recipe": "walking,3,12,28|a,27,43,58,43,green|check,39,10,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000310,
+    "recipe": "check,6,7,50",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000316,
+    "recipe": "person,4,12,36|question,38,8,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000327,
+    "recipe": "apple,3,18,25|t,=,32,31,18,blue|apple,38,18,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000328,
+    "recipe": "t,▶,30,17,17,blue|r,6,10,58,51,blue|c,20,35,10|c,44,35,10",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000329,
+    "recipe": "shield,7,8,46|check,37,30,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000331,
+    "recipe": "ruler,3,42,14|t,↘,35,17,26|l,28,26,43,45,blue|l,35,22,23,30,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000333,
+    "recipe": "star,19,3,26|box,3,32,25|box,36,28,26|e,32,24,64,58,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000338,
+    "recipe": "boat,7,25,45|l,23,25,44,51,blue|l,34,22,55,48,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000339,
+    "recipe": "plant,2,25,24|a,24,36,37,29,blue|tree,37,4,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000340,
+    "recipe": "person,5,11,34|key,38,20,25|e,35,16,63,48,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000341,
+    "recipe": "brain,7,12,39|bulb,37,3,24|check,39,34,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000342,
+    "recipe": "person,3,17,31|box,37,23,24|a,28,29,44,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000356,
+    "recipe": "pot,6,13,49|t,~,19,9,13,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000360,
+    "recipe": "gloves,1,12,28|gloves,35,12,28|t,×,32,34,16,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000361,
+    "recipe": "sun,4,8,31|a,31,23,56,40",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000367,
+    "recipe": "speech,3,8,34|book,32,25,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000368,
+    "recipe": "couch,4,10,56",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000372,
+    "recipe": "scale,5,13,36|t,£,49,31,24,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000378,
+    "recipe": "person,2,15,27|think,18,4,21|check,39,22,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000382,
+    "recipe": "house,3,13,30|plant,30,18,27|plant,39,36,22|plant,11,36,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000385,
+    "recipe": "person,2,16,31|think,22,5,20|apple,40,20,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000386,
+    "recipe": "glass,2,20,30|dog,32,12,31|e,31,11,63,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000388,
+    "recipe": "ball,17,15,30|t,1,48,32,22,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000389,
+    "recipe": "clipboard,5,9,35|warn,36,19,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000390,
+    "recipe": "ball,2,12,18|ball,22,12,18|ball,42,12,18|ball,12,34,18|ball,33,34,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000391,
+    "recipe": "house,4,9,31|people,25,27,36",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000398,
+    "recipe": "clock,4,10,37|t,1,48,31,23,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000399,
+    "recipe": "apple,2,15,18|apple,22,15,18|apple,43,15,18|e,0,11,42,39,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000403,
+    "recipe": "mask,8,8,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000408,
+    "recipe": "scale,5,9,47|t,>,49,48,22,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000410,
+    "recipe": "l,14,8,50,8,blue|l,32,8,32,19,gold|l,32,19,12,29,gold|l,32,19,52,29,gold|r,13,29,51,57,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000414,
+    "recipe": "person,4,16,32|flag,41,4,21|a,30,30,49,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000415,
+    "recipe": "speech,2,11,30|t,=,33,30,17,blue|bulb,39,13,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000418,
+    "recipe": "box,5,16,40|lock,37,28,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000419,
+    "recipe": "moon,4,10,31|calendar,34,16,27|a,21,45,44,45",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000421,
+    "recipe": "ball,4,12,19|ball,23,12,19|ball,42,12,19|ball,4,34,19|ball,23,34,19|ball,42,34,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000426,
+    "recipe": "bag,5,26,30|plane,30,5,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000427,
+    "recipe": "boy,4,10,27|girl,34,10,27|l,19,45,49,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000432,
+    "recipe": "ear,7,7,50",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000434,
+    "recipe": "mail,4,13,40|heart,35,25,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000435,
+    "recipe": "eye,3,14,34|glass,34,17,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000440,
+    "recipe": "person,3,19,31|clock,37,4,22|note,35,30,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000444,
+    "recipe": "hand,3,4,25|ball,33,19,19|a,43,36,43,57,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000448,
+    "recipe": "cup,14,14,36|r,13,10,51,55,blue|l,16,17,48,17,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000449,
+    "recipe": "hand,37,17,26|box,1,17,25|a,28,32,43,32,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000450,
+    "recipe": "person,3,10,37|check,37,14,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000453,
+    "recipe": "tool,4,14,27|box,32,17,29|a,24,48,45,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000454,
+    "recipe": "oven|bread,19,28,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000455,
+    "recipe": "person,3,21,31|alarm,34,9,28|sun,5,3,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000456,
+    "recipe": "baby,1,17,19|person,22,13,22|old,43,10,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000462,
+    "recipe": "hand,3,22,29|heart,31,12,31",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000463,
+    "recipe": "folder,3,12,39|glass,34,24,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000466,
+    "recipe": "person,3,12,35|check,37,16,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000469,
+    "recipe": "boat,4,15,43|a,37,12,58,12",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000470,
+    "recipe": "dog,3,10,49|a,60,7,51,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000474,
+    "recipe": "person,4,8,41|plate,34,33,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000478,
+    "recipe": "lend",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000479,
+    "recipe": "t,¢,32,32,38,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000482,
+    "recipe": "heart,5,10,37|check,35,29,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000484,
+    "recipe": "belt",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000485,
+    "recipe": "desk",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000486,
+    "recipe": "person,2,14,28|person,35,25,27|hand,22,22,20|a,29,24,42,35,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000488,
+    "recipe": "ball,5,21,20|t,<,32,32,17,blue|ball,41,9,17|ball,41,28,17|ball,41,45,17",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000489,
+    "recipe": "neckbody",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000491,
+    "recipe": "t,!,32,31,37,red|t,!,48,31,21,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000493,
+    "recipe": "people,27,9,35|a,3,30,30,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000495,
+    "recipe": "sequence",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000496,
+    "recipe": "menu",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000497,
+    "recipe": "forkchoice",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000498,
+    "recipe": "clock,10,9,43|t,∞,48,45,21,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000499,
+    "recipe": "chooseany",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000500,
+    "recipe": "apple,2,7,19|apple,22,7,19|apple,42,7,19|apple,2,30,19|apple,22,30,19|apple,42,30,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000501,
+    "recipe": "cloud,2,7,29|t,≈,36,32,32,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000502,
+    "recipe": "person,6,8,45|e,10,7,38,24,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000503,
+    "recipe": "shoe,3,13,28|shoe,33,13,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000506,
+    "recipe": "road,5,8,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000507,
+    "recipe": "old,5,7,43|calendar,38,30,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000508,
+    "recipe": "ball,17,15,30|e,12,10,52,53,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000510,
+    "recipe": "r,22,35,44,55,blue|a,9,27,52,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000511,
+    "recipe": "l,8,49,56,49,blue|a,32,10,32,44,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000519,
+    "recipe": "ago",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000520,
+    "recipe": "roll",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000521,
+    "recipe": "r,6,19,58,29,blue|l,12,29,12,45,gold|l,20,29,20,45,gold|l,28,29,28,45,gold|l,36,29,36,45,gold|l,44,29,44,45,gold|l,52,29,52,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000522,
+    "recipe": "pig,0,0,1|plate,10,10,46",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000525,
+    "recipe": "salt,7,7,50",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000526,
+    "recipe": "sun,4,10,33|t,≈,45,34,28,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000527,
+    "recipe": "battery,4,13,39|cross,37,29,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000528,
+    "recipe": "ball,2,21,18|ball,23,21,18|ball,44,21,18|e,42,17,64,43,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000532,
+    "recipe": "woman,4,9,35|bag,39,21,24|l,26,45,51,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000535,
+    "recipe": "bulb,10,7,44",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000537,
+    "recipe": "person,2,13,32|bike,26,24,35",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000539,
+    "recipe": "plant,4,14,35|heart,34,19,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000543,
+    "recipe": "apple,3,18,24|t,=,32,32,18,blue|apple,37,18,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000546,
+    "recipe": "pipe",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000549,
+    "recipe": "old,3,9,40|bulb,38,7,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000552,
+    "recipe": "person,3,11,35|check,37,16,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000556,
+    "recipe": "person,2,12,34|bag,39,20,23|a,45,48,23,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000557,
+    "recipe": "road,3,23,55|t,mi,32,14,17,blue|a,9,52,55,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000560,
+    "recipe": "camera,3,11,38|t,●,48,19,20,red|t,→,49,43,16,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000565,
+    "recipe": "c,13,22,8,blue|r,26,14,40,30,gold|e,45,13,62,31,blue|c,13,45,8,blue|r,26,37,40,53,gold|e,45,36,62,54,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000569,
+    "recipe": "people,2,14,35|box,38,21,24|l,23,45,51,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000572,
+    "recipe": "apple,3,17,24|ball,37,17,24|question,22,1,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000573,
+    "recipe": "clock,2,10,27|a,28,25,39,25|clock,39,10,25|e,36,6,64,39,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000575,
+    "recipe": "clock,6,8,48|l,9,51,54,12,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000577,
+    "recipe": "t,●,16,18,19,red|t,●,44,18,19,blue|t,●,16,45,19,green|t,●,44,45,19,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000578,
+    "recipe": "tooth,9,7,46",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000584,
+    "recipe": "position,under",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000585,
+    "recipe": "ball,18,16,28|l,7,50,57,50,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000586,
+    "recipe": "simultaneous",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000587,
+    "recipe": "calendar,3,8,38|check,37,27,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000588,
+    "recipe": "apple,2,17,26|ball,37,17,26|e,34,13,64,45,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000596,
+    "recipe": "thinking,3,14,36|question,38,7,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000599,
+    "recipe": "calendar,6,8,44|t,↻,47,45,24,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000603,
+    "recipe": "r,5,19,59,32,blue|l,12,32,12,55,blue|l,52,32,52,55,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000604,
+    "recipe": "t,1,14,18,22,blue|t,2,14,33,22,blue|t,3,14,52,22,blue|l,29,16,54,16,gold|l,29,34,54,34,gold|l,29,52,54,52,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000605,
+    "recipe": "person,5,10,37|t,ϟ,49,29,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000609,
+    "recipe": "t,!,32,32,35",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000611,
+    "recipe": "person,2,16,29|tv,30,12,31|a,27,31,36,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000612,
+    "recipe": "door,7,8,45|a,57,32,37,32,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000613,
+    "recipe": "music,7,7,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000614,
+    "recipe": "key,7,16,33|question,40,7,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000618,
+    "recipe": "position,above",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000620,
+    "recipe": "teacher,3,6,30|people,28,25,34|book,5,35,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000629,
+    "recipe": "ball,1,20,18|ball,45,20,18|a,31,30,20,30|a,33,30,44,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000630,
+    "recipe": "person,2,18,26|person,35,18,26|check,23,2,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000631,
+    "recipe": "box,10,26,44|r,8,12,56,27,gold|a,32,3,32,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000632,
+    "recipe": "bag,2,18,24|a,24,33,42,33|person,41,12,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000635,
+    "recipe": "driver|a,3,52,13,52,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000636,
+    "recipe": "person,1,16,24|person,39,16,24|gift,24,24,17|a,24,46,40,46,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000638,
+    "recipe": "person,1,15,30|money,27,9,23|bag,36,28,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000639,
+    "recipe": "flag,cn",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000641,
+    "recipe": "walking,2,14,32|drum,33,23,28|a,6,51,53,51,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000642,
+    "recipe": "position,below",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000645,
+    "recipe": "glass,3,8,35|note,33,18,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000651,
+    "recipe": "plant,7,5,50|l,6,52,57,52,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000652,
+    "recipe": "box,5,13,28|box,33,29,26|r,3,9,60,59,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000663,
+    "recipe": "hand,4,25,29|ball,35,6,25|a,43,27,30,38",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000664,
+    "recipe": "tumbler",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000666,
+    "recipe": "camera,5,7,36|t,▶,48,42,20,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000671,
+    "recipe": "plant,6,9,42|water,39,9,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000672,
+    "recipe": "road,4,24,56|walking,16,5,27|a,30,15,30,49",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000673,
+    "recipe": "r,5,8,28,24,blue|r,36,8,59,24,blue|r,5,28,28,54,blue|r,36,28,59,54,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000678,
+    "recipe": "alarm,2,13,31|a,32,32,48,32|running,42,16,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000685,
+    "recipe": "note,4,8,40|t,A,49,24,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000688,
+    "recipe": "man,4,12,38|ticket,34,27,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000691,
+    "recipe": "dishplate",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000696,
+    "recipe": "people,3,20,30|t,!,38,13,20,red|t,!,52,31,17,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000700,
+    "recipe": "t,12,32,32,32",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000703,
+    "recipe": "bag,4,21,26|person,37,11,25|a,18,13,45,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000714,
+    "recipe": "pencil,8,7,36|e,32,32,60,60,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000715,
+    "recipe": "r,4,5,30,30,blue|r,33,5,60,30,blue|r,4,33,60,59,blue|speech,7,7,19|boy,34,34,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000719,
+    "recipe": "eye,8,8,48|l,9,52,54,11,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000721,
+    "recipe": "calendar,3,10,38|t,↻,49,36,23,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000723,
+    "recipe": "r,9,9,54,56,blue|l,20,11,25,42,white|l,43,11,39,42,white|l,24,43,40,43,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000726,
+    "recipe": "person,3,17,30|boxopen,35,19,27|question,37,2,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000741,
+    "recipe": "paint,4,6,31|pencil,28,24,32",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000743,
+    "recipe": "mail,3,17,43|r,43,8,60,25,gold|t,★,51,16,12,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000746,
+    "recipe": "robot,7,7,50",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000751,
+    "recipe": "sun,6,6,32|a,34,21,57,41",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000756,
+    "recipe": "paint,3,12,28|music,34,8,26|book,20,36,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000758,
+    "recipe": "personwork,4,6,40|clipboard,34,25,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000760,
+    "recipe": "cup,13,18,34|a,6,15,18,8,blue|a,55,45,44,53,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000763,
+    "recipe": "clock,3,12,28|a,27,30,48,30|flag,45,7,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000764,
+    "recipe": "position,along",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000765,
+    "recipe": "calendar,2,12,29|a,29,31,59,31|t,●,13,48,12,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000766,
+    "recipe": "person,8,1,47|house,42,37,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000772,
+    "recipe": "glass,4,10,36|check,35,24,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000773,
+    "recipe": "beforetime",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000774,
+    "recipe": "position,around",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000775,
+    "recipe": "cat,2,13,31|r,36,8,61,49,blue|cat,38,17,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000782,
+    "recipe": "people,4,15,37|house,36,10,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000784,
+    "recipe": "cup,8,12,36|l,8,22,45,22,gold|check,38,32,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000786,
+    "recipe": "t,○,12,30,22,blue|t,○,33,30,22,blue|t,◔,53,30,22,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000787,
+    "recipe": "building,5,5,37|computer,29,31,31",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000790,
+    "recipe": "plant,1,17,25|a,27,32,38,32|tree,38,10,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000794,
+    "recipe": "sun,2,2,28|leaf,34,3,27|plant,2,35,27|cloud,34,35,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000796,
+    "recipe": "brain,3,13,31|a,29,32,41,32,blue|note,40,12,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000797,
+    "recipe": "position,across",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000799,
+    "recipe": "doctor,9,5,45",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000802,
+    "recipe": "people,3,14,43|question,44,13,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000803,
+    "recipe": "woman,4,5,40|child,34,24,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000805,
+    "recipe": "plate,9,13,45|moon,42,5,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000807,
+    "recipe": "position,behind",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000808,
+    "recipe": "person,4,14,31|plate,34,24,27|t,!,40,11,15",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000810,
+    "recipe": "runner,6,8,46|a,4,44,21,44,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000813,
+    "recipe": "position,inside",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000816,
+    "recipe": "island",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000820,
+    "recipe": "calendar,7,7,48|t,Fri,32,43,13,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000822,
+    "recipe": "clock,3,10,31|t,!,45,19,24,red|star,35,30,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000827,
+    "recipe": "t,●,32,32,36,blue|check,39,43,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000828,
+    "recipe": "people,1,14,41|person,41,13,22|e,39,10,64,40,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000829,
+    "recipe": "nature",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000830,
+    "recipe": "ball,4,10,28|running,32,15,30|bike,16,35,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000831,
+    "recipe": "people,2,26,39|person,35,12,26|crown,39,0,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000835,
+    "recipe": "wrench,4,12,36|check,36,25,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000838,
+    "recipe": "t,●,9,32,14,blue|t,●,31,32,23,gold|t,●,53,32,31,blue|e,20,14,42,48,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000839,
+    "recipe": "r,9,10,55,54,blue|t,∅,32,31,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000843,
+    "recipe": "eye,3,15,32|warn,36,11,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000844,
+    "recipe": "person,2,9,37|note,32,27,29|pencil,40,7,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000845,
+    "recipe": "flower,3,13,30|plant,32,18,27|sun,33,1,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000849,
+    "recipe": "r,5,9,59,55,blue|check,9,14,23|cross,34,31,23|point,1,34,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000851,
+    "recipe": "flag,tw",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000853,
+    "recipe": "road,3,24,49|a,24,36,48,13|e,33,7,61,32,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000857,
+    "recipe": "garden",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000858,
+    "recipe": "t,$,32,32,36",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000869,
+    "recipe": "plate,4,18,47|t,◆,43,26,18,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000871,
+    "recipe": "driver",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000877,
+    "recipe": "tennis,30,27,29|e,6,4,36,36,blue|l,20,33,10,55,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000878,
+    "recipe": "person,4,9,37|music,33,8,22|t,♪,48,43,18,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000882,
+    "recipe": "r,10,5,54,60,blue|r,19,24,45,49,gold|l,19,25,45,25,white",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000884,
+    "recipe": "ball,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000887,
+    "recipe": "string",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000890,
+    "recipe": "position,beside",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000893,
+    "recipe": "throatbody",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000898,
+    "recipe": "calendar,4,10,39|t,•,49,38,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000902,
+    "recipe": "basket,4,13,39|apple,37,29,24|bread,33,10,24|l,4,54,60,54,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000903,
+    "recipe": "borrow",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000905,
+    "recipe": "people,2,12,33|bag,38,21,24|a,18,48,50,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000910,
+    "recipe": "turtle,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000912,
+    "recipe": "fridge",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000919,
+    "recipe": "person,3,14,32|speech,30,7,32|t,!,47,22,12,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000923,
+    "recipe": "teacher,4,7,33|book,34,26,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000924,
+    "recipe": "apple,3,15,24|t,/,32,31,22,blue|ball,37,15,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000927,
+    "recipe": "box,3,13,35|question,38,15,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000928,
+    "recipe": "apple,3,15,25|apple,36,15,25|t,=,32,50,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000930,
+    "recipe": "ball,3,16,19|ball,24,16,19|ball,45,16,19|l,43,42,61,54,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000931,
+    "recipe": "bread,4,15,34|building,32,8,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000933,
+    "recipe": "clock,8,8,42|t,•,48,46,18,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000936,
+    "recipe": "shield,33,13,29|a,3,32,32,32,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000937,
+    "recipe": "boxopen,5,27,34|star,27,5,30|a,34,32,34,15",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000938,
+    "recipe": "person,3,15,32|think,25,3,22|clock,42,23,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000939,
+    "recipe": "personwork,5,7,37|scale,34,27,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000940,
+    "recipe": "brain,5,11,38|t,?,47,34,22,blue|t,⋯,32,52,17",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000941,
+    "recipe": "person,4,11,36|question,39,8,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000945,
+    "recipe": "person,4,10,33|key,37,17,25|l,24,44,50,44,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000947,
+    "recipe": "plane,3,4,32|globe,25,23,36",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000948,
+    "recipe": "egg,4,17,28|flower,31,9,30|egg,28,34,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000951,
+    "recipe": "clock,4,13,32|l,35,31,61,31,blue|e,42,22,56,40,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000952,
+    "recipe": "rain,3,9,27|a,28,29,39,29|umbrella,38,12,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000953,
+    "recipe": "position,between",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000957,
+    "recipe": "person,6,4,40|book,27,30,33",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000958,
+    "recipe": "teacher,7,6,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000964,
+    "recipe": "speech,5,8,48|t,ABC,32,28,17,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000965,
+    "recipe": "sun,8,8,35|clock,33,29,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000976,
+    "recipe": "cup,6,12,36|water,41,18,21|l,38,46,60,15,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000977,
+    "recipe": "sun,3,8,28|rain,34,8,28|t,↔,32,48,22,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000979,
+    "recipe": "apple,3,17,25|apple,37,17,25|a,24,46,48,46",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000980,
+    "recipe": "glass,3,12,32|check,36,16,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000982,
+    "recipe": "boxopen,3,20,36|question,35,8,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000984,
+    "recipe": "ball,3,12,19|ball,23,12,19|ball,43,12,19|ball,13,34,19|ball,33,34,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000985,
+    "recipe": "flag,7,8,40|building,30,30,31",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000986,
+    "recipe": "person,4,12,33|hand,34,23,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000987,
+    "recipe": "computer,5,8,44|t,</>,43,40,14,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000988,
+    "recipe": "book,3,12,37|star,36,22,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000990,
+    "recipe": "road,4,28,43|a,29,36,53,14|check,43,3,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000992,
+    "recipe": "clock,3,12,35|check,36,23,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000993,
+    "recipe": "boxopen,7,10,48|t,0,49,47,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000995,
+    "recipe": "globe,6,9,46|flag,39,3,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000996,
+    "recipe": "clock,9,9,43|t,●,47,46,13,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000997,
+    "recipe": "folder,4,10,35|clock,34,28,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000998,
+    "recipe": "flag,us",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3000999,
+    "recipe": "person,2,12,34|t,US,49,32,17,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001000,
+    "recipe": "calendar,5,8,40|t,↻,47,43,20,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001002,
+    "recipe": "person,3,15,31|bulb,34,8,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001005,
+    "recipe": "road,3,25,47|flag,38,4,24|check,38,36,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001007,
+    "recipe": "person,3,13,31|people,31,25,32|star,35,2,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001008,
+    "recipe": "globe,4,12,37|plane,35,4,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001009,
+    "recipe": "person,3,13,34|warn,37,18,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001014,
+    "recipe": "speech,4,9,49|t,中,32,29,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001017,
+    "recipe": "c,23,32,14,gold|c,42,32,14,blue|heart,24,1,17",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001020,
+    "recipe": "baseball,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001025,
+    "recipe": "people,3,14,42|question,43,9,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001027,
+    "recipe": "l,6,42,58,20,blue|a,6,42,58,20,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001035,
+    "recipe": "personwork,8,7,38|star,36,9,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001036,
+    "recipe": "person,3,7,40|speaker,35,20,24|note,34,40,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001041,
+    "recipe": "oven|pot,30,6,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001043,
+    "recipe": "chicken,7,7,50",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001047,
+    "recipe": "hand,1,20,28|person,32,9,30|heart,21,3,17",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001049,
+    "recipe": "calendar,5,9,38|sun,34,4,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001050,
+    "recipe": "bag,3,19,32|note,30,10,31|check,39,37,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001053,
+    "recipe": "person,5,6,39|star,35,20,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001064,
+    "recipe": "worker,3,8,39|gear,36,26,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001066,
+    "recipe": "man,8,9,46|star,40,3,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001067,
+    "recipe": "person,6,9,40|shield,35,25,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001072,
+    "recipe": "person,3,15,30|door,36,8,27|a,26,45,45,45",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001075,
+    "recipe": "teen,8,6,49|student,37,34,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001076,
+    "recipe": "person,4,13,34|question,39,7,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001080,
+    "recipe": "doctor,3,7,37|tooth,35,25,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001085,
+    "recipe": "person,3,9,37|mail,35,24,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001086,
+    "recipe": "woman,3,7,39|plate,35,28,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001087,
+    "recipe": "book,5,8,38|pencil,34,27,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001091,
+    "recipe": "t,100,32,32,30,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001092,
+    "recipe": "t,1000,32,32,24,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001096,
+    "recipe": "house,1,14,30|house,34,14,29|wave,23,35,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001097,
+    "recipe": "think,4,8,34|t,?,46,29,24,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001099,
+    "recipe": "person,3,14,31|heart,35,12,27|check,39,39,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001100,
+    "recipe": "brain,3,12,35|calendar,35,20,27|a,29,17,44,14,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001102,
+    "recipe": "person,3,12,31|heart,33,7,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001104,
+    "recipe": "hospital,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001105,
+    "recipe": "person,2,18,28|speech,24,3,35|note,38,34,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001108,
+    "recipe": "gear,5,9,48|wrench,36,31,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001109,
+    "recipe": "med,8,8,48",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001112,
+    "recipe": "car,1,10,29|car,32,10,29|car,17,35,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001113,
+    "recipe": "scooter,5,9,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001118,
+    "recipe": "house,3,5,48|r,27,34,60,48,gold|l,31,48,31,58,blue|l,54,48,54,58,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001120,
+    "recipe": "position,through",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001121,
+    "recipe": "t,?,32,14,19,blue|a,32,23,12,48|a,32,23,53,48|check,3,42,18|cross,45,42,18",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001130,
+    "recipe": "box,7,14,42|question,38,6,24",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001132,
+    "recipe": "star,7,8,42|t,!,47,38,22,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001134,
+    "recipe": "apple,1,10,20|ball,22,10,20|book,43,10,20|t,✓,32,43,22,green",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001135,
+    "recipe": "calendar,3,9,40|t,•,47,44,20,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001137,
+    "recipe": "brain,4,12,37|check,36,26,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001138,
+    "recipe": "man,1,18,26|woman,37,18,26|speech,22,1,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001139,
+    "recipe": "people,2,12,34|r,39,8,60,49,blue|people,40,16,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001140,
+    "recipe": "person,3,19,27|ruler,30,24,32|t,!,46,12,20,red",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001142,
+    "recipe": "yesterday",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001143,
+    "recipe": "star,5,9,36|happy,34,22,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001145,
+    "recipe": "bag,5,14,31|money,34,7,27|t,↑,47,42,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001146,
+    "recipe": "tree,7,7,50|star,21,0,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001148,
+    "recipe": "road,3,28,47|question,34,4,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001150,
+    "recipe": "building,5,5,54",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001151,
+    "recipe": "sun,3,7,29|clock,25,20,35",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001153,
+    "recipe": "storefront,2,9,36|person,33,19,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001154,
+    "recipe": "r,5,8,59,52,blue|t,1+1,32,28,16,white|l,12,56,52,56,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001161,
+    "recipe": "people,3,13,34|r,39,8,60,49,blue|people,40,16,19",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001171,
+    "recipe": "butterfly,6,6,52",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001172,
+    "recipe": "woman,3,13,33|house,32,8,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001174,
+    "recipe": "person,2,13,34|fish,35,29,26|l,29,13,48,29,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001175,
+    "recipe": "people,28,12,34|a,2,34,30,31",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001177,
+    "recipe": "worker,3,11,36|tool,35,23,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001181,
+    "recipe": "plate,5,12,32|chair,35,15,26|r,4,8,60,54,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001186,
+    "recipe": "person,3,13,31|calendar,32,9,30|check,37,35,22",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001190,
+    "recipe": "person,2,13,34|globe,32,21,30",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001199,
+    "recipe": "plate,5,10,34|chef,33,17,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001203,
+    "recipe": "hand,3,22,26|key,27,13,24|check,42,35,20",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001207,
+    "recipe": "school,3,10,40|child,36,22,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001209,
+    "recipe": "school,2,8,40|teen,36,21,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001210,
+    "recipe": "school,2,8,40|bookcase,36,22,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001211,
+    "recipe": "robot,4,12,37|brain,34,5,27",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001212,
+    "recipe": "robot,3,18,35|speech,35,4,27|speech,36,34,23",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001213,
+    "recipe": "robot,31,17,31|speech,3,5,32|a,23,34,38,34,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001214,
+    "recipe": "personwork,3,7,37|hand,34,28,26",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001215,
+    "recipe": "speech,3,5,32|a,25,32,41,32,blue|robot,37,25,25",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001216,
+    "recipe": "speech,2,6,31|speech,30,28,32|t,A,18,20,14,blue|t,中,46,43,15,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001218,
+    "recipe": "note,10,5,46|l,19,29,43,29,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001221,
+    "recipe": "computer,3,9,42|r,37,22,58,57,blue|r,41,26,48,34,gold|r,50,26,56,34,gold|r,41,38,48,47,gold|r,50,38,56,47,gold",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001223,
+    "recipe": "person,2,9,36|speech,34,8,28|t,♪,48,43,19,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001224,
+    "recipe": "person,3,12,31|speech,30,5,31",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001225,
+    "recipe": "speech,2,5,34|speech,28,27,34",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001227,
+    "recipe": "lock,6,11,43|t,•••,45,46,14,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001228,
+    "recipe": "shield,4,8,45|lock,33,29,28",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001230,
+    "recipe": "note,5,6,39|glass,25,21,30|check,41,38,21",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001234,
+    "recipe": "globe,4,7,40|glass,29,27,33",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001235,
+    "recipe": "camera,2,10,34|tool,32,26,29",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001237,
+    "recipe": "r,5,36,15,56,blue|r,23,23,33,56,gold|r,41,10,53,56,blue",
+    "source": "Original composition; Noto Emoji where used"
+  },
+  {
+    "id": 3001238,
+    "recipe": "box,6,12,42|l,40,12,58,23,blue|l,58,23,58,46,blue",
+    "source": "Original composition; Noto Emoji where used"
+  }
+]
